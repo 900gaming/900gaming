@@ -27,5 +27,7 @@ a {
 img.logo {
     display: block;
     width: 90vw;
-    max-width: 1280px;
+    max-width: 1200px;
+    max-height: 85vh;
+    object-fit: contain;
 }
